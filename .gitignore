@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+conda-meta/
+.ipynb_checkpoints/
+.vscode/
