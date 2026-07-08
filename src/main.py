@@ -1,7 +1,12 @@
 from fastapi import FastAPI
+from src.api.event_routes import router as event_router
 
-app = FastAPI()
+app = FastAPI(
+  title="Cortado Smarty",
+)
+
+app.include_router(event_router)
 
 @app.get("/")
-async def root():
-    return {"message": "Hello World"}
+def root():
+  return {"message": "Welcome to Cortado Smarty!"}

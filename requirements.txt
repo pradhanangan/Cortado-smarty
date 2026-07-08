@@ -5,6 +5,7 @@ click==8.4.1
 colorama==0.4.6
 fastapi==0.137.2
 h11==0.16.0
+httpx==0.28.1
 idna==3.18
 packaging==26.0
 pydantic==2.13.4
